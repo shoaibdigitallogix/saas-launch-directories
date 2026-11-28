@@ -3,3 +3,4 @@ description: A checked list of launch platforms and directories for SaaS and AI 
 theme: jekyll-theme-minimal
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap

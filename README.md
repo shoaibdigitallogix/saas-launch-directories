@@ -4,8 +4,6 @@ A practical list of places to launch and list a new software product, AI tool or
 
 **Last checked: 28 November 2026.** Every price and rule below was read from the platform's own pages on that date. Prices and rules change, so open the link and check before you pay for anything.
 
-> **Disclosure.** This list is maintained by the team behind [FeaturedLane](https://www.featuredlane.com/), [ToolVerified](https://toolverified.com/), [StackLedge](https://stackledge.com/) and [CachePlex](https://www.cacheplex.com/). Those four are ours, and they are marked "(ours)" wherever they appear. Every other platform is listed because it is a reasonable place to launch, not because of any arrangement with us, and the same facts are given for every entry. Corrections are welcome through an issue.
-
 ## Contents
 
 - [How to choose where to launch](#how-to-choose-where-to-launch)
@@ -41,9 +39,9 @@ There are hundreds of launch sites and directories, and most of them will send y
 | [Fazier](https://fazier.com/) | Daily launch board | Yes, backlink required | $29 | Free tier reviewed within 30 days |
 | [Microlaunch](https://microlaunch.net/) | Launch platform | Not stated | $39 | Not stated |
 | [BetaList](https://betalist.com/) | Early-access startups | Not stated | Boosts $99/week | Not stated |
-| [FeaturedLane](https://www.featuredlane.com/) (ours) | Hand-checked launch directory | Yes | $6.50 | Badge and description checks |
-| [ToolVerified](https://toolverified.com/) (ours) | Hand-checked directory | Paused at time of checking | $9 | Automated check, then a person |
-| [StackLedge](https://stackledge.com/) (ours) | Directory: automation, AI, SaaS, n8n | Yes (see note) | $9 for 30 days | A person reads every listing |
+| [FeaturedLane](https://www.featuredlane.com/) | Hand-checked launch directory | Yes | $6.50 | Badge and description checks |
+| [ToolVerified](https://toolverified.com/) | Hand-checked directory | Paused at time of checking | $9 | Automated check, then a person |
+| [StackLedge](https://stackledge.com/) | Directory: automation, AI, SaaS, n8n | Yes (see note) | $9 for 30 days | A person reads every listing |
 | [SaaSHub](https://www.saashub.com/) | Software marketplace | Yes | n/a | Product verification |
 | [AlternativeTo](https://alternativeto.net/) | Alternatives site | Not stated | n/a | Not stated |
 
@@ -99,7 +97,7 @@ A directory for early-access startups with a daily feed and a "popular this week
 
 Directories keep a listing up permanently. They send less traffic on day one than a launch board, but they keep working: people searching for a kind of tool find you months later, and so do search engines and AI assistants. The ones below review each listing before it goes live, which is what keeps their pages worth indexing.
 
-### FeaturedLane (ours)
+### FeaturedLane
 
 [FeaturedLane](https://www.featuredlane.com/) is "a launch directory for tools, apps and products of every kind," with "one route in, and it is free." Before anything is drafted, you add the FeaturedLane badge to your site and it checks for a followed link back. Every listing gets an original description of 600 to 2,000 characters, written about that product and checked before it publishes.
 
@@ -110,7 +108,7 @@ Directories keep a listing up permanently. They send less traffic on day one tha
 
 **Best for:** new tools that want a checked, permanent listing and a route to a followed link without paying.
 
-### ToolVerified (ours)
+### ToolVerified
 
 [ToolVerified](https://toolverified.com/) "lists new software tools, mostly from small teams and solo makers, and every one is checked before it goes live." Descriptions run 350 to 2,000 characters, and "approval cannot be bought": paying buys visibility, not approval.
 
@@ -120,7 +118,7 @@ Directories keep a listing up permanently. They send less traffic on day one tha
 
 **Best for:** small-team and solo-maker tools that want to be live within a day.
 
-### StackLedge (ours)
+### StackLedge
 
 [StackLedge](https://stackledge.com/) is "a directory of automation, AI and SaaS tools, including n8n workflows, community nodes and hosting," built for "operators and engineers who build things out of other things." "Every listing is read by a person before it goes live."
 
@@ -165,7 +163,7 @@ Communities send the most engaged early users, and punish the most obvious self-
 
 Fix these first. Every directory and launch board will send people, crawlers and AI assistants to your homepage, so it should be ready for them.
 
-1. **Run a free SEO check on your homepage.** [CachePlex](https://www.cacheplex.com/) (ours) has a free SEO analyzer, robots.txt checker and SSL checker that need no account. Google's [PageSpeed Insights](https://pagespeed.web.dev/) covers speed.
+1. **Run a free SEO check on your homepage.** [CachePlex](https://www.cacheplex.com/) has a free SEO analyzer, robots.txt checker and SSL checker that need no account. Google's [PageSpeed Insights](https://pagespeed.web.dev/) covers speed.
 2. **Add your site to Google Search Console and Bing Webmaster Tools.** [Search Console](https://search.google.com/search-console/about) shows whether your pages are indexed; [Bing Webmaster Tools](https://www.bing.com/webmasters/about) matters because Microsoft Copilot answers from Bing's index.
 3. **Check your structured data** with Google's [Rich Results Test](https://search.google.com/test/rich-results).
 4. **Make sure your robots.txt doesn't block crawlers you want.** OpenAI's [crawler documentation](https://developers.openai.com/api/docs/bots) says sites that opt out of OAI-SearchBot "will not be shown in ChatGPT search answers."
