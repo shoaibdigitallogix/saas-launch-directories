@@ -36,6 +36,7 @@ There are hundreds of launch sites and directories, and most of them will send y
 | [Show HN](https://news.ycombinator.com/showhn.html) | Community launch | Yes | n/a | Community rules, points threshold |
 | [Uneed](https://www.uneed.best/) | Daily launch board | Yes, queue of 50+ days | $19.99 | Free submissions moderated |
 | [DevHunt](https://devhunt.org/) | Weekly board, dev tools | Yes, nofollow listing | $49 | Not stated |
+| [Tool Index](https://toolindex.net/) | Directory of AI tools and software | Yes, with a link back and about four weeks' wait | $29.99 | Every submission reviewed |
 | [Fazier](https://fazier.com/) | Daily launch board | Yes, backlink required | $29 | Free tier reviewed within 30 days |
 | [Microlaunch](https://microlaunch.net/) | Launch platform | Not stated | $39 | Not stated |
 | [BetaList](https://betalist.com/) | Early-access startups | Not stated | Boosts $99/week | Not stated |
